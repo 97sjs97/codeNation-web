@@ -1,0 +1,84 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+header {
+  height: 30vh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+nav {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 30%;
+}
+
+main {
+  height: 70vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  box-sizing: border-box;
+}
+.card-img-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 250px;
+  width: 200px;
+  box-shadow: 8px;
+  box-sizing: border-box;
+  border: solid black 5px;
+  border-radius: 5px 5px 0 0;
+}
+
+.card-img {
+  border: 1px solid black;
+  border-radius: 40px;
+  height: 100px;
+  width: 200px;
+}
+.products {
+  width: 80%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  height: 100px;
+  width: 100px;
+  align-items: center;
+  padding: 20px;
+}
+
+/* .card.para.card-img-container {
+  height: 200px;
+  width: 100%;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+} */
+
+footer {
+  height: 20vh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+}
+a {
+  color: black;
+  text-decoration: none;
+}
